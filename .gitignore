@@ -1,0 +1,6 @@
+.gradle-user-home/
+.gradle/
+app/build/
+app/.cxx/
+app/src/main/jniLibs/arm64-v8a/libllama_server.so
+local.properties
