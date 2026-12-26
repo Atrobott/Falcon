@@ -2,6 +2,8 @@
 
 Falcon is a native Kotlin launcher for running a local llama.cpp model on an arm64 Android device. This folder contains the Android project source and a debug APK.
 
+If you want it for windows check out installer in release.
+
 ## Included
 
 - Android source, JNI/CMake configuration, Gradle wrapper, and GitHub Actions workflow
